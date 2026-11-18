@@ -1,4 +1,4 @@
-
+// Login using data created with fakerjs
 class LoginPage {
 
     constructor(page) {
@@ -50,3 +50,5 @@ class LoginPage {
 }
 
 module.exports = LoginPage;
+
+
